@@ -1,0 +1,13 @@
+"use strict";
+(() => {
+    const nombreCompleto = (nombre, apellido, upper = false) => {
+        if (upper) {
+            return `${nombre} ${apellido || "No tiene apellido"}`.toUpperCase();
+        }
+        else {
+            return `${nombre} ${apellido || "No tiene apellido"}`;
+        }
+    };
+    const name = nombreCompleto("Tony", "Stark");
+    console.log(name);
+})();

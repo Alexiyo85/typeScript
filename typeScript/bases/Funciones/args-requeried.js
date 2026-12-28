@@ -4,6 +4,6 @@
         return `${nombre} ${apellido}`;
     };
     let noName;
-    const nombre = nombreCompleto('Tony', 'Stark');
+    const nombre = nombreCompleto("Tony", "Stark");
     console.log(nombre);
 })();
