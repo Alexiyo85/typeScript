@@ -6,4 +6,3 @@
     console.log(`I'm ${batman}`);
     console.log(batman.toUpperCase());
 })();
-//# sourceMappingURL=strings.js.map

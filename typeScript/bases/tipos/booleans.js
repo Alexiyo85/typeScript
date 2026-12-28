@@ -5,4 +5,3 @@
     isSuperman = (isBatman) ? true : false;
     console.log({ isBatman });
 })();
-//# sourceMappingURL=booleans.js.map
