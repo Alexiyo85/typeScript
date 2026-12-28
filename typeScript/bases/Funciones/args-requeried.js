@@ -7,3 +7,4 @@
     const nombre = nombreCompleto("Tony", "Stark");
     console.log(nombre);
 })();
+//# sourceMappingURL=args-requeried.js.map

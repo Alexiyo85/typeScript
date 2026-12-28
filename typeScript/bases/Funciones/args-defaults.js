@@ -11,3 +11,4 @@
     const name = nombreCompleto("Tony", "Stark");
     console.log(name);
 })();
+//# sourceMappingURL=args-defaults.js.map

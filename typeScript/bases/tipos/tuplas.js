@@ -4,3 +4,4 @@
     console.log(avenger[0]);
     console.log(avenger[1]);
 })());
+//# sourceMappingURL=tuplas.js.map

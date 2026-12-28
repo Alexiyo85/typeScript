@@ -6,3 +6,4 @@
     const superman = fullName("ClarK", "Joseph", "Superman");
     console.log({ superman });
 })();
+//# sourceMappingURL=args-rests.js.map
