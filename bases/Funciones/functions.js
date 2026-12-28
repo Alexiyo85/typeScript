@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 (() => {
     const hero = 'Flash';
     function returnName() {
@@ -9,3 +10,4 @@
     };
     const herName = returnName();
 })();
+//# sourceMappingURL=functions.js.map

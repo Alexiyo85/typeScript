@@ -5,7 +5,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
         return `${nombre} ${apellido}`;
     };
     let noName;
-    const nombre = nombreCompleto('Tony', 'Stark');
+    const nombre = nombreCompleto("Tony", "Stark");
     console.log(nombre);
 })();
 //# sourceMappingURL=args-requeried.js.map
