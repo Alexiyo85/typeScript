@@ -1,1 +1,5 @@
+<<<<<<< HEAD:bases/Funciones/args-requeried.js.map
 {"version":3,"file":"args-requeried.js","sources":["args-requeried.ts"],"names":[],"mappings":";;AAAA,CAAC,GAAG,EAAE;IACJ,MAAM,cAAc,GAAG,CAAC,MAAc,EAAE,QAAgB,EAAU,EAAE;QAClE,OAAO,GAAG,MAAM,IAAI,QAAQ,EAAE,CAAC;IACjC,CAAC,CAAC;IAEF,IAAI,MAAc,CAAC;IACnB,MAAM,MAAM,GAAG,cAAc,CAAC,MAAM,EAAE,OAAO,CAAC,CAAC;IAE/C,OAAO,CAAC,GAAG,CAAC,MAAM,CAAC,CAAC;AACtB,CAAC,CAAC,EAAE,CAAC"}
+=======
+{"version":3,"file":"args-requeried.js","sources":["args-requeried.ts"],"names":[],"mappings":";AAAA,CAAC,GAAG,EAAE;IACJ,MAAM,cAAc,GAAG,CAAC,MAAc,EAAE,QAAgB,EAAU,EAAE;QAClE,OAAO,GAAG,MAAM,IAAI,QAAQ,EAAE,CAAC;IACjC,CAAC,CAAC;IAEF,IAAI,MAAc,CAAC;IACnB,MAAM,MAAM,GAAG,cAAc,CAAC,MAAM,EAAE,OAAO,CAAC,CAAC;IAE/C,OAAO,CAAC,GAAG,CAAC,MAAM,CAAC,CAAC;AACtB,CAAC,CAAC,EAAE,CAAC"}
+>>>>>>> ejercicios:typeScript/bases/Funciones/args-requeried.js.map
