@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 (() => {
     let avenger = 123;
     let exists;
@@ -10,3 +11,4 @@
     console.log(exists);
     console.log(power);
 })();
+//# sourceMappingURL=any.js.map

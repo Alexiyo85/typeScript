@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 (() => {
     let avengers = 10;
     console.log(avengers);
@@ -10,3 +11,4 @@
         console.log('Nos salvamos');
     }
 })();
+//# sourceMappingURL=numbers.js.map
